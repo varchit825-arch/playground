@@ -4,3 +4,9 @@ i have made some changde
 now i am preparint to make changes for second commit
 
 lets check without comiting how this line behave with git diff
+-
+-
+-
+-
+-
+ok after first push of this file i am preparing for second push 

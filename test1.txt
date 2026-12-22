@@ -10,3 +10,7 @@ lets check without comiting how this line behave with git diff
 -
 -
 ok after first push of this file i am preparing for second push 
+-
+-
+-
+so now i am in my_branch testing my brach by comiting changes

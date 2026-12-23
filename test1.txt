@@ -10,3 +10,5 @@ lets check without comiting how this line behave with git diff
 -
 -
 ok after first push of this file i am preparing for second push 
+
+_making my first time changes in master branch to see changes in my_branch
